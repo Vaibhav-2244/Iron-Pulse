@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#ffb4a8",
+                    "surface-dim": "#131313",
+                    "on-primary": "#690100",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "tertiary-fixed": "#72ff70",
+                    "tertiary": "#00e639",
+                    "primary-fixed": "#ffdad4",
+                    "outline-variant": "#5f3f3a",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-primary-fixed-variant": "#930100",
+                    "on-primary-fixed": "#410000",
+                    "error": "#ffb4ab",
+                    "surface-container-low": "#1c1b1b",
+                    "surface-container-highest": "#353534",
+                    "inverse-on-surface": "#313030",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-tertiary": "#003907",
+                    "secondary-fixed": "#e5e2e1",
+                    "outline": "#b08781",
+                    "on-background": "#e5e2e1",
+                    "on-tertiary-fixed": "#002203",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-bright": "#3a3939",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary": "#ffb4a8",
+                    "background": "#131313",
+                    "primary-container": "#e60000",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-container": "#201f1f",
+                    "inverse-primary": "#c00100",
+                    "surface-tint": "#ffb4a8",
+                    "secondary": "#c8c6c5",
+                    "on-secondary": "#313030",
+                    "surface": "#131313",
+                    "on-tertiary-container": "#eaffe1",
+                    "on-error": "#690005",
+                    "error-container": "#93000a",
+                    "tertiary-container": "#00851d",
+                    "surface-variant": "#353534",
+                    "on-surface-variant": "#e9bcb5",
+                    "on-error-container": "#ffdad6",
+                    "on-surface": "#e5e2e1",
+                    "tertiary-fixed-dim": "#00e639",
+                    "secondary-container": "#474746",
+                    "on-tertiary-fixed-variant": "#00530e",
+                    "on-primary-container": "#fff7f5",
+                    "on-secondary-container": "#b7b5b4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #ffb4a8 0%, #e60000 100%);
+        }
+        .cinematic-overlay {
+            background: linear-gradient(to top, rgba(19, 19, 19, 1) 0%, rgba(19, 19, 19, 0.4) 50%, rgba(19, 19, 19, 0) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/60 backdrop-blur-xl shadow-2xl shadow-black/50">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-none">
+<div class="text-2xl font-black italic tracking-tighter text-neutral-100 font-['Epilogue'] uppercase">
+                IRON PULSE
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-['Epilogue'] tracking-tighter uppercase font-black text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Home</a>
+<a class="font-['Epilogue'] tracking-tighter uppercase font-black text-red-500 border-b-2 border-red-600 pb-1" href="#">Programs</a>
+<a class="font-['Epilogue'] tracking-tighter uppercase font-black text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Membership</a>
+<a class="font-['Epilogue'] tracking-tighter uppercase font-black text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Gallery</a>
+<a class="font-['Epilogue'] tracking-tighter uppercase font-black text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Reviews</a>
+<a class="font-['Epilogue'] tracking-tighter uppercase font-black text-neutral-400 hover:text-neutral-100 transition-colors" href="#">Contact</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-on-background">menu</span>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-[1600px] mx-auto">
+<!-- Section Header -->
+<header class="mb-16 md:mb-24 flex flex-col items-start gap-2">
+<span class="label-md font-bold text-primary tracking-[0.2em] uppercase text-xs">The Kinetic Monolith</span>
+<h1 class="font-headline font-black text-6xl md:text-9xl tracking-tighter leading-none uppercase">
+                ELITE<br/><span class="text-primary-container">PROGRAMS</span>
+</h1>
+</header>
+<!-- Programs Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 h-auto md:h-[900px]">
+<!-- Strength Training (Featured Large) -->
+<div class="md:col-span-8 md:row-span-2 group relative overflow-hidden bg-surface-container-low min-h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 ease-[cubic-bezier(0.2,0,0,1)] scale-105 group-hover:scale-100" data-alt="Intense close-up of a muscular athlete lifting heavy iron plates in a moody industrial gym with high contrast shadows and red rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSjl5L-hoFr3BUN8iS48OIRkx2AQvrLMjcSuoUaejZZ2ZIG7tWJLCC1OsSc3afhrAf5W1_CeBLlajEHs644CF87cj2eWyVXwXMm2bTQWRUJ2Xt_t6tvTbuwVQMj0vN-2z61ybG1dFWCoRFELdUkVjPO_7_s8m6U49jBa92brI-DatycNozjwmG4wsryAAWCOwURibnEfn5Yi3A-PiIEh5p5xandXjgF0CVSDzeJ-uQmrgn62Pz_U0B5LB_77_XOFISqxFogSxee4gT"/>
+<div class="absolute inset-0 cinematic-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8 md:p-12 w-full">
+<p class="font-label text-tertiary font-bold tracking-widest text-xs uppercase mb-2">Power &amp; Mass</p>
+<h3 class="font-headline font-black text-4xl md:text-6xl text-white uppercase tracking-tighter">Strength Training</h3>
+</div>
+</div>
+<!-- Fat Loss -->
+<div class="md:col-span-4 group relative overflow-hidden bg-surface-container-low min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="Athlete sprinting on a curved manual treadmill in a high-end dark studio with motion blur and cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrKIIh3w546OQmrgudCwBEtEtV8ZkOR2EGZmmWHi8CzSZ4Kc8eeZUBnWHnRbJ66NJhKuk7eValhZA-b_XqwJTBELdJ-8ddWdvSjAQ1yYUjLy3ebcV7nbeVOmGO5_FpiJ9oqZRormin5M-aW0k5shQrhjST76okL2nmCV5NSSlyJzFZ4vUPYIVDXkjuShpHLugKxI3DNLq_UutIEDuTh88XK7mGfuKMBc3a1vQQ5g3hcofLb4dHbMwrIbbiF_p4w1U14Z5wMh3MkazI"/>
+<div class="absolute inset-0 cinematic-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<p class="font-label text-primary font-bold tracking-widest text-xs uppercase mb-2">Metabolic Fire</p>
+<h3 class="font-headline font-black text-3xl text-white uppercase tracking-tighter">Fat Loss</h3>
+</div>
+</div>
+<!-- CrossFit -->
+<div class="md:col-span-4 group relative overflow-hidden bg-surface-container-low min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="Athlete performing a high-intensity rope slam in a gritty gym with sweat droplets and dramatic side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFuRbhHVsiZGNQ-64h82aJha9G9blBkQNUHOVKToJwe-ICHYPyvGTHgrM26ccWQqSTRZRirfxRB-SNVhLdibURWQW5tdaKz5ZNj5kYc3NAlM9XOn6rhjPtU5CdkDXzCMgAiX4dQaipObAWuIEn24Zx_zqbDm5C97LeTbBw-ub2e_tCBxuhA5DanTBAozI-UTYLDD4nUxIT4ritizlOsT33BkvrS9OzLxkCxIJ4FKpGDnd6BUvlP4E8lIji5aMEkTWvVdOjFdqicDCc"/>
+<div class="absolute inset-0 cinematic-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<p class="font-label text-primary-container font-bold tracking-widest text-xs uppercase mb-2">High Intensity</p>
+<h3 class="font-headline font-black text-3xl text-white uppercase tracking-tighter">CrossFit</h3>
+</div>
+</div>
+<!-- Functional Training -->
+<div class="md:col-span-6 group relative overflow-hidden bg-surface-container-low min-h-[350px]">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="Female athlete doing kettlebell swings in a minimalist luxury gym space with clean architectural lines and moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq6NZzHGCRwhbhCzarYffKecv7h_VBAcILfO45qaKZsAuGNAgY6LhclPoZJXeWeVhTAJl279KqhZnDD4o22fJlcWOB3J62gQD_Jnv0TM2AlK_pLD7Q5yWuMSo7EoKYJHsAgyzdmGPDTfnR74_Xdeyp1SFWp45rGlqhO3Yq46Ctc7ABa94DtJ3twGN0z3aryOxif5g3HAMoBnwCUWcnxuhR82vw7hsC6zcchblNc_kWxBbxSkE0oJ2BubBc19unUFb1B5eCAqx5jz0S"/>
+<div class="absolute inset-0 cinematic-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<p class="font-label text-secondary font-bold tracking-widest text-xs uppercase mb-2">Bio-Mechanics</p>
+<h3 class="font-headline font-black text-3xl md:text-4xl text-white uppercase tracking-tighter">Functional Training</h3>
+</div>
+</div>
+<!-- Yoga & Recovery -->
+<div class="md:col-span-6 group relative overflow-hidden bg-surface-container-low min-h-[350px]">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="Person in a deep yoga pose within a serene dark studio, soft atmospheric fog and a single overhead spotlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuGFgzc2V7JFuqw901ksOWi-5mTKkiKwc4L-P9giLBZveHdWheC8S8jipgMXVZuIe-BGRWlCoOXo53q6TjmfBwsYLEJ_UaPxfvnQMKcCK3PauEsZA1ZLMp3ZjsauDtppiPDWMcge_RDTxJYy8tdHKfxIiuiYYLMkfjG_wVodmCNaGbF4aBWD0j3k9OFJq3WMNozTCR-lBjoY7kIW_MLYIlLPkHIlzZ7tuMzdvItSMO6zVObpzVw1gMIr5kfJnCmvwJxFRtCYLMTs1x"/>
+<div class="absolute inset-0 cinematic-overlay"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<p class="font-label text-tertiary-fixed-dim font-bold tracking-widest text-xs uppercase mb-2">Elasticity &amp; Flow</p>
+<h3 class="font-headline font-black text-3xl md:text-4xl text-white uppercase tracking-tighter">Yoga &amp; Recovery</h3>
+</div>
+</div>
+</div>
+<!-- Bottom CTA -->
+<div class="mt-24 flex flex-col items-center justify-center text-center gap-8">
+<p class="font-body text-secondary-fixed max-w-xl text-lg opacity-80">
+                Experience the raw power of the kinetic monolith. Our elite coaching staff is ready to architect your evolution.
+            </p>
+<button class="kinetic-gradient text-on-primary-container font-headline font-black text-xl md:text-2xl py-6 px-16 uppercase tracking-tighter ease-[cubic-bezier(0.2,0,0,1)] transition-all active:scale-95 hover:shadow-[0_0_40px_rgba(230,0,0,0.4)]">
+                CONSULT A COACH
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-950 w-full py-12 px-8 border-t border-neutral-800/20">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 w-full max-w-[1600px] mx-auto">
+<div class="text-xl font-black text-neutral-200 font-['Epilogue'] italic">
+                IRON PULSE
+            </div>
+<div class="flex gap-6">
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-neutral-500 hover:text-neutral-100 transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-neutral-500 hover:text-neutral-100 transition-colors" href="#">Terms of Service</a>
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-neutral-500 hover:text-neutral-100 transition-colors" href="#">Careers</a>
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-neutral-500 hover:text-neutral-100 transition-colors" href="#">Press</a>
+</div>
+<div class="font-['Manrope'] text-xs uppercase tracking-widest text-neutral-500 text-center md:text-right">
+                © 2024 IRON PULSE FITNESS CLUB. THE KINETIC MONOLITH.
+            </div>
+</div>
+</footer>
+</body></html>
